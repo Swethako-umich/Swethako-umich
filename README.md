@@ -1,16 +1,24 @@
-## Hi there 👋
+# Swetha Konduru
 
-<!--
-**Swethako-umich/Swethako-umich** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**UX Designer & Researcher** · MS Information @ University of Michigan · Graduating May 2026
 
-Here are some ideas to get you started:
+I design AI-powered interfaces and research systems. The kind where a prototype isn't just a deliverable, it's a research probe. My work sits at the intersection of user-centered design, agentic AI workflows, and accessibility.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### What I'm working on
+
+- Building multi-agent AI pipelines where UX Research, Design, QA, and Dev agents communicate autonomously, eliminating the wait time between roles
+- Designing with AI as a collaborator: reusable prompt modules, specialized agents trained for specific workflows, Figma-integrated documentation
+- Reducing error rates in AI chatbot interfaces by fixing the real problem: mismatched user expectations, not unclear copy
+
+
+### Tools
+
+**Design** · Figma · Adobe Creative Suite  
+**AI Workflow** · Claude · ChatGPT · Notebook LM · Perplexity · Figma Make  
+**Code** · Python · HTML · CSS  
+
+
+### Find me
+
+[Portfolio](https://www.spidyspirit.com) · [LinkedIn](https://www.linkedin.com/in/skonduru/) · swethako@umich.edu
